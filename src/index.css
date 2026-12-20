@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@theme {
+  --font-sans: "Space Grotesk", ui-sans-serif, system-ui;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --color-syn: #00f0ff; --color-gold: #ffb703; --color-hid: #7b2cbf; --color-ink: #05060a;
+}
+html { background: #05060a; }
+body { margin: 0; color: #e6e9f2; font-family: var(--font-sans); background: #05060a; }
+.panel { background: rgba(8,10,18,.62); backdrop-filter: blur(14px); border: 1px solid rgba(0,240,255,.14); border-radius: 14px; }
+main a, main button, main input, main textarea, main .panel { pointer-events: auto; }
+.float-tag { white-space: nowrap; font-family: var(--font-mono), "Noto Sans Devanagari"; opacity: .5; text-shadow: 0 0 12px currentColor; transition: .3s; pointer-events: auto; cursor: default; user-select: none; }
+.float-tag:hover { opacity: 1; text-shadow: 0 0 26px currentColor; }
+.chip { font-family: var(--font-mono); font-size: 12px; padding: 5px 10px; border-radius: 999px; border: 1px solid rgba(123,44,191,.5); transition: .25s; }
+.chip:hover { border-color: #00f0ff; box-shadow: 0 0 14px rgba(0,240,255,.45); color: #00f0ff; }
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
